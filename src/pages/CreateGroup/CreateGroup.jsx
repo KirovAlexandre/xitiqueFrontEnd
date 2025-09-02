@@ -121,6 +121,33 @@ export default function GrupoForm() {
           </div>
 
           {/* Linha 4 */}
+           <div className="row mb-3">
+            <div className="col-md-6">
+              <label className="form-label">Data de Início</label>
+              <input
+                type="date"
+                className="form-control"
+                name="dataInicio"
+                value={form.dataInicio}
+                onChange={handleChange}
+              />
+            </div>
+            <div className="col-md-6">
+             <label className="form-label">Método de Pagamento</label>
+              <select
+                className="form-select"
+                name="metodoPagamento"
+                value={form.metodoPagamento}
+                onChange={handleChange}
+              >
+                <option value="">Selecione...</option>
+                <option value="mpesa">M-Pesa</option>
+                <option value="emola">E-Mola</option>
+                <option value="mkesh">mKesh</option>
+              </select>
+            </div>
+          </div>
+
 
           <button type="submit" className="btn btn-success w-10">
             Criar Grupo

@@ -70,7 +70,7 @@ export default function Sidebar() {
               </NavLink>{/*Ver Meus Grupos*/}
             </li>
             <li>
-              <NavLink to="/home" activeclassname={styles.active}>
+              <NavLink to="/listGroup" activeclassname={styles.active}>
                 Entrar
               </NavLink>
             </li>
