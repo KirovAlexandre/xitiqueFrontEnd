@@ -1,0 +1,35 @@
+.container { 
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.contentWrapper {
+  display: flex;
+  flex: 1;
+}
+
+.sidebar {
+  width: 240px;
+  background: #096339; /* cor do sidebar */
+  display: flex;
+  flex-direction: column;
+}
+
+.pageArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar ocupando 100% da largura restante */
+.nav {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.main {
+  flex: 1;
+  padding: 1rem;
+  background: #F5F5F5; /* ou outro tom neutro para o conteúdo */
+}

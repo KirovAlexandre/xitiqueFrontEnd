@@ -1,0 +1,74 @@
+.sidebar {
+  width: 220px;
+  background-color: #096339; /* cinza escuro */
+  color: white;
+  padding: 20px;
+  min-height: 100vh; /* ocupar toda a altura */
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 15px;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.active {
+  background: #3b82f6; /* azul */
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  margin: 0;
+}
+
+.menu a, .submenuTitle {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.menu a:hover, .submenuTitle:hover {
+  background: #128C4A; /* verde mais claro no hover */
+}
+
+.active {
+  background: #0F5E2D; /* verde ainda mais escuro quando ativo */
+}
+
+.submenu {
+  list-style: none;
+  padding-left: 1rem;
+  margin: 0;
+  background: #0B4426; /* verde escuro para submenu */
+}
+
+.submenu li a {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+}

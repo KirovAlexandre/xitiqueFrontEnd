@@ -1,0 +1,31 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* ícone do usuário à direita */
+  padding: 1rem 2rem;
+  background: #4CAF50; /* fundo claro para contraste com sidebar verde escuro */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid #E0E0E0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.userIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: #E8F5E9; /* verde clarinho para destacar */
+  color: #096339;       /* verde do sidebar */
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.userIcon:hover {
+  background: #C8E6C9; /* verde hover mais claro */
+  transform: scale(1.1);
+}
